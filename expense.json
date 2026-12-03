@@ -1,0 +1,22 @@
+[
+    {
+        "Category": "food",
+        "Amount": 900.0,
+        "Description": "kil"
+    },
+    {
+        "Category": "transport",
+        "Amount": 700.0,
+        "Description": "abuja"
+    },
+    {
+        "Category": "food",
+        "Amount": 900.0,
+        "Description": "rice"
+    },
+    {
+        "Category": "transport",
+        "Amount": 10000.0,
+        "Description": "ikeja"
+    }
+]
